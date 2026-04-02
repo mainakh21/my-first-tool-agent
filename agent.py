@@ -3,7 +3,7 @@ import json
 
 # --- 1. Ollama config (no API key needed) ---
 OLLAMA_URL = "http://localhost:11434/api/chat"
-MODEL = "qwen2.5:0.5b"  # must support tool use; pulled via: ollama pull qwen2.5
+MODEL = "llama3.2"  # must support tool use; pulled via: ollama pull llama3.2
 
 # --- 2. Define your tools ---
 # Ollama uses OpenAI-compatible format: wrap in {"type": "function", "function": {...}}
@@ -54,6 +54,10 @@ MOCK_TICKER_DATA = {
 
 def run_tool(tool_name, tool_input):
     """Routes a tool call to the actual implementation."""
+    # Ollama sometimes returns arguments as a JSON string instead of a dict
+    if isinstance(tool_input, str):
+        tool_input = json.loads(tool_input)
+
     if tool_name == "calculator":
         try:
             result = eval(tool_input["expression"])  # safe for a local demo
