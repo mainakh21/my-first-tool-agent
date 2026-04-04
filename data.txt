@@ -1,0 +1,34 @@
+TICKER REFERENCE DATA
+=====================
+
+AAPL
+  Name:        Apple Inc.
+  Exchange:    NASDAQ
+  Asset Class: Equity
+  Sector:      Technology
+  Currency:    USD
+  Active:      Yes
+
+MSFT
+  Name:        Microsoft Corp.
+  Exchange:    NASDAQ
+  Asset Class: Equity
+  Sector:      Technology
+  Currency:    USD
+  Active:      Yes
+
+GS
+  Name:        Goldman Sachs
+  Exchange:    NYSE
+  Asset Class: Equity
+  Sector:      Finance
+  Currency:    USD
+  Active:      Yes
+
+JPM
+  Name:        JP Morgan Chase
+  Exchange:    NYSE
+  Asset Class: Equity
+  Sector:      Finance
+  Currency:    USD
+  Active:      Yes
